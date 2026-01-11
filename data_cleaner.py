@@ -1,6 +1,6 @@
 # Simple automation script to clean a list of data
 
-data = ["  hello", "world  ", "  python  "]
+data = ["  hello", "there  ", " fathima,   "]
 
 def clean_data(data_list):
     return [item.strip() for item in data_list]
